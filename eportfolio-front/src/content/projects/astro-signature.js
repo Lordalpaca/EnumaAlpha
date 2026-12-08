@@ -1,6 +1,6 @@
 export default {
   slug: "astro-signature",
-  title: "Astro-Signature: AI-Made Leadership Quiz",
+  title: "Astro-Signature: Discover the Power Written in Your Stars",
   description:
     "An interactive, bilingual astrology quiz that calculates a real birth chart in the browser and reveals one of 16 leadership archetypes. AI was used at every stage: character design, visual and video production, and birth-chart calculation help.",
   thumbnail: "/projects/astro-signature/thumbnail.jpg",
