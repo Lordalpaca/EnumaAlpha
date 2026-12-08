@@ -23,7 +23,7 @@ I first heard it in the teaser for the game Silent Hill f and played that track 
 
 SHOMYO is my first step toward that. It lets me play with the instruments I fell in love with (the sho mouth organ, the hichiriki, the taiko) alongside temple chanting, tuned to a gagaku-style pitch, and conduct them with my own hands.
 
-That same temple visit gave me one more surprise. On the shrine wall I spotted a golden crest of three triangles, and my brain instantly screamed "Zelda!" I later learned it is a samurai clan crest in Japan. Anyway, this page is about SHOMYO.
+That same temple visit gave me one more surprise. On the shrine wall I spotted a golden crest of three triangles, and my brain instantly screamed "Zelda!" I later learned it comes from the crest of the Hōjō, a samurai clan, known as the mitsu-uroko, or three scales. Anyway, this page is about SHOMYO.
 
 ![The golden crest I spotted at Enoshima Shrine, Nakatsunomiya, Japan](/projects/shomyo/enoshima-crest.jpg)
 

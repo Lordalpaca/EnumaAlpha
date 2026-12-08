@@ -3,7 +3,7 @@ export default {
   title: "Astro-Signature: AI-Made Leadership Quiz",
   description:
     "An interactive, bilingual astrology quiz that calculates a real birth chart in the browser and reveals one of 16 leadership archetypes. AI was used at every stage: character design, visual and video production, and birth-chart calculation help.",
-  thumbnail: "/projects/astro-signature/og.jpg",
+  thumbnail: "/projects/astro-signature/thumbnail.jpg",
   tags: [
     "React",
     "Vite",
