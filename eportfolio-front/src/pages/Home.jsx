@@ -5,6 +5,7 @@ import { ThemeToggle } from "../components/ThemeToggle"
 import { Navbar } from "../components/Navbar"
 import { HeroSection } from "../components/HeroSection"
 import AboutSection from "../components/AboutSection"
+import { PlaySection } from "../components/PlaySection"
 import { ProjectsSection } from "../components/ProjectsSection"
 import { Footer } from "../components/Footer"
 
@@ -36,6 +37,7 @@ function Home() {
       <main>
         <HeroSection />
         <AboutSection />
+        <PlaySection />
         <ProjectsSection />
       </main>
 

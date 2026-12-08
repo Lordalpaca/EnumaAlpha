@@ -5,10 +5,18 @@ import sukonthnai from "./sukonthnai.js";
 import leafywear from "./leafywear.js";
 import optogeneticPaceMachine from "./optogenetic-pace-machine.js";
 import spaceCowApocalypse from "./space-cow-apocalypse.js";
+import astroSignature from "./astro-signature.js";
+import asdToolkits from "./asd-toolkits.js";
+import shomyo from "./shomyo.js";
+import alphaFirstLight from "./alpha-first-light.js";
 
 // Add new projects to this array
 // They will automatically appear on the home page and get their own detail page
 export const projects = [
+  astroSignature,
+  shomyo,
+  alphaFirstLight,
+  asdToolkits,
   theSparklingHour2126,
   contentAutomation,
   sukonthnai,
