@@ -2,7 +2,7 @@ export default {
   slug: "space-cow-apocalypse",
   title: "Space Cow Apocalypse",
   description: "A family board game about cows escaping a zombie apocalypse in space — designed to promote quality time through futuristic-themed gameplay.",
-  thumbnail: "/projects/space-cow/thumbnail.png",
+  thumbnail: "/projects/space-cow/thumbnail-yt.jpg",
   tags: ["Product Design", "Adobe Photoshop", "Adobe Illustrator", "Laser Cutting", "3D Printing"],
   date: "2023",
   content: `
