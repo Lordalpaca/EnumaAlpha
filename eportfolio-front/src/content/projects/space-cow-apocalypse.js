@@ -10,11 +10,11 @@ export default {
 
 > *"Have you ever wondered how life would be as a cow? What a peaceful life. Chewing grasses in a green field and chilling all day."*
 
-Many of my projects stemmed from jokes. Space Cow Apocalypse was one of the projects from the joke I made when I felt so tired of human life and wanted to live peacefully like a cow.
+Many of my projects stemmed from jokes. Space Cow Apocalypse was one of the projects from the joke I made when I felt so tired of human life and wanted to live peacefully like a cow. But my team said...
 
-> *"But what about a cow in a zombie-apocalyptic world?"*
+> *"Let's do space travel or zombie survival instead."*
 
-To explore that possibility, I introduce you...
+We could not decide, so that's why my cow's life is now in danger. I introduce you...
 
 ![Space Cow Apocalypse Board Game](/projects/space-cow/game-photo.png)
 
