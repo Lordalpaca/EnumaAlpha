@@ -2,7 +2,7 @@ export default {
   slug: "astro-signature",
   title: "Astro-Signature: Discover the Power Written in Your Stars",
   description:
-    "An interactive, bilingual astrology quiz that calculates a real birth chart in the browser and reveals one of 16 leadership archetypes. AI was used at every stage: character design, visual and video production, and birth-chart calculation help.",
+    "An interactive, bilingual astrology quiz that calculates a real birth chart in the browser and reveals one of 16 leadership archetypes. AI helped along the way with character design, scene and video production, and working through the birth-chart maths, all directed and refined by hand.",
   thumbnail: "/projects/astro-signature/thumbnail.jpg",
   tags: [
     "React",
@@ -22,21 +22,20 @@ export default {
 
 **Astro-Signature** is a quiz built with an astrologer friend to promote her platform and her talk at NEXTOPIA. A visitor enters their birth date, time and city, travels through a portal, and lands on a planet where their **leadership archetype** is revealed as a character, with a shareable 9:16 poster card made for Instagram Stories.
 
-It is also a showcase of how far one developer can push a full creative production with AI in the loop.
+It is also a project where I learned how to direct AI tools across a full creative production.
 
 [Visit the live site →](https://astro-signature.app/)
 
 ![Archetype: Earth + Fire](/projects/astro-signature/avatar-earth-fire.webp)
 
-## AI in every stage of production
+## How I used AI
 
-I deliberately used AI across the whole pipeline, not just for code:
+AI was a tool I worked with throughout, and a stubborn one. Almost nothing came out right the first time, so a lot of the work was directing, rejecting and re-prompting until it matched what I had in my head.
 
-- **Character design.** The 16 archetype characters (every pairing of Fire, Earth, Air and Water as dominant and secondary element) were designed with AI image generation, then directed and curated by me for one consistent art style.
-- **World and scene production.** The planets the visitor lands on, the portal scene, and the home illustration were generated, then chroma-keyed, despilled and layered by hand so the code can animate them (rotating rainbow behind a transparent portal, parallax, twinkling sparkles).
-- **AI video.** Short clips for story beats were produced with AI video tools, used only where code could not do the job. The warp travel is code-driven WebGL.
-- **Birth-chart calculation.** AI helped me work out and verify the astronomy and astrology maths: planet positions, Whole Sign houses, tropical zodiac, timezone and daylight-saving edge cases. The engine is covered by automated tests, including seven timezone and DST cases.
-- **Development.** The app itself was built with an AI coding agent under my direction, with specs, requirements and a task list kept in the repo.
+- **Character design.** The 16 archetype characters were made with AI image tools. I wrote the creative direction, rejected a lot of drafts, and kept fighting the tools until the characters felt like one family in one art style.
+- **Scenes and video.** The planets, the portal and the home illustration started as AI generations. I cleaned them up by hand (chroma keying, despilling, layering) so the code could animate them. A few short story clips came from AI video, and the warp travel is code-driven WebGL.
+- **Birth-chart calculation.** I used AI as a study partner to work through the astronomy and astrology maths, including house systems and timezone and daylight-saving edge cases. The engine has automated tests to check the results, including seven timezone and DST cases.
+- **Code.** I built the app with an AI coding agent, working from specs and a task list I kept in the repo, and reviewing what it produced.
 
 ## The 16 archetypes
 

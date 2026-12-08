@@ -37,7 +37,7 @@ export function PlaySection() {
               </div>
               <div className="p-6 md:p-8 flex flex-col justify-center">
                 <span className="inline-flex items-center gap-1 text-xs uppercase tracking-widest text-primary mb-3">
-                  <Sparkles className="h-4 w-4" /> Featured: AI in every stage
+                  <Sparkles className="h-4 w-4" /> Featured: made with AI as a tool
                 </span>
                 <h3 className="text-2xl font-bold mb-3 group-hover:text-primary transition-colors">
                   {featured.title}
@@ -46,7 +46,7 @@ export function PlaySection() {
                   {featured.description}
                 </p>
                 <div className="flex flex-wrap gap-2">
-                  {["Character design", "Scene + video production", "Birth-chart calculation"].map(
+                  {["Character design", "Scenes and video", "Birth-chart maths"].map(
                     (t) => (
                       <span
                         key={t}
