@@ -15,6 +15,14 @@ export default {
   category: "games",
   date: "2026",
   content: `
+## Why I made it
+
+I am obsessed with **gagaku**, the court music of Japan.
+
+I first heard it in the teaser for the game Silent Hill f and played that track on repeat for days. Later I visited a Japanese temple that was playing the same kind of music, and I was surprised to learn it was a real genre, centuries old, with its own instruments and tuning. That moment pulled me in even deeper. I want to compose a piece of my own one day.
+
+SHOMYO is my first step toward that. It lets me play with the instruments I fell in love with (the sho mouth organ, the hichiriki, the taiko) alongside temple chanting, tuned to a gagaku-style pitch, and conduct them with my own hands.
+
 ## Overview
 
 **SHOMYO** turns your webcam into a conductor's baton. One hand **mixes** the orchestra by pinching a pillar and lifting for volume. The other hand **plays** the notes: melody, chords, horn pitch, monk vowels, drum hits and bowls. A chop is a great drum, and two hands chopping is a full tutti.
@@ -32,10 +40,6 @@ There are no audio files. Every voice is generated in the browser:
 - A canvas mandala reacts to the live audio spectrum.
 - Hand tracking runs in the browser with MediaPipe. Without a camera it falls back to mouse and keyboard.
 - A built-in recorder captures canvas and audio into a video.
-
-## Why it is here
-
-It is the kind of thing I like to build: an interactive piece where the player's body is the controller, the sound design is the game, and everything runs in a single page with no build step.
 
 ## What I Did
 
