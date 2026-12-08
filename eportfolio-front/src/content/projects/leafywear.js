@@ -2,7 +2,7 @@ export default {
   slug: "leafywear",
   title: "LeafyWear",
   description: "A wearable on-the-go peritoneal dialysis device that reduces the time and cost of dialysis treatment, giving patients freedom in motion.",
-  thumbnail: "/projects/leafywear/thumbnail.png",
+  thumbnail: "/projects/leafywear/thumbnail-yt.jpg",
   tags: ["Biomedical Engineering", "Circuit Design", "Arduino", "PCB Design", "Fusion360"],
   date: "2024",
   content: `
